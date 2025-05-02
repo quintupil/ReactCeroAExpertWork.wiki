@@ -1,4 +1,4 @@
-# 📚 Documentación de TuProyecto
+# 📚 Documentación de Tu Proyecto
 
 ¡Bienvenido a la wiki oficial de **TuProyecto**!  
 Aquí encontrarás toda la información necesaria para instalar, usar, contribuir y entender el proyecto.
